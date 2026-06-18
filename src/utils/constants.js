@@ -1,0 +1,31 @@
+const USER_ROLES = Object.freeze({
+  USER: 'USER',
+  ADMIN: 'ADMIN'
+});
+
+const KYC_STATUS = Object.freeze({
+  PENDING: 'PENDING',
+  APPROVED: 'APPROVED',
+  REJECTED: 'REJECTED'
+});
+
+const KYC_ACTION = Object.freeze({
+  SUBMITTED: 'SUBMITTED',
+  APPROVED: 'APPROVED',
+  REJECTED: 'REJECTED'
+});
+
+const TRANSACTION_TYPES = Object.freeze({
+  CREDIT: 'CREDIT',
+  DEBIT: 'DEBIT'
+});
+
+const DAILY_DEBIT_LIMIT = 100000;
+
+module.exports = {
+  USER_ROLES,
+  KYC_STATUS,
+  KYC_ACTION,
+  TRANSACTION_TYPES,
+  DAILY_DEBIT_LIMIT
+};
